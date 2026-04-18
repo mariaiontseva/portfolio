@@ -2397,6 +2397,23 @@
         </div>
       </div>
 
+      <div class="live-card" onclick="openModal('saudadeModal')" style="cursor:pointer;">
+        <div class="live-card-header">
+          <span class="live-card-type">Native App · iOS</span>
+          <svg class="github-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+        </div>
+        <div class="live-card-preview-wrap">
+          <img src="saudade-cover.png" alt="Saudade">
+        </div>
+        <h3>Saudade</h3>
+        <p>A native iOS companion for tourists and newcomers settling into Portugal. Scenario-led missions, a survival vocabulary, an on-camera menu and document decoder, live bilingual translation, and one-tap SOS — built for the messy middle between phrasebook and fluency.</p>
+        <div class="live-card-tags">
+          <span>App Design</span>
+          <span>React Native</span>
+          <span>Expo</span>
+        </div>
+      </div>
+
       <a href="https://web-production-5a50.up.railway.app/" class="live-card" target="_blank">
         <div class="live-card-header">
           <span class="live-card-type">Design + Code</span>
@@ -2926,6 +2943,48 @@ document.addEventListener('keydown', (e) => {
 </div>
 
 <!-- PlantApp Modal -->
+<!-- Saudade Modal -->
+<div class="project-modal-overlay" id="saudadeModal" onclick="if(event.target===this)closeModal('saudadeModal')">
+  <button class="modal-close" onclick="closeModal('saudadeModal')">&times;</button>
+  <div class="project-modal">
+    <div class="modal-header">
+      <h2>Saudade</h2>
+      <p>A native iOS companion for tourists and newcomers navigating real life in Portugal — from the <em>pastelaria</em> queue to SEF appointments. Six practical pillars: scenario-led missions, a searchable survival vocabulary, an on-camera decoder for menus and signs, a bilingual translator, daily streak-driven progress, and a one-tap SOS for moments when you need help <em>now</em>. Designed for the messy middle between phrasebooks and fluency.</p>
+    </div>
+    <div class="modal-screens layout-plantapp">
+      <div class="mobile-showcase">
+        <div class="mobile-showcase-label">Native App · iOS</div>
+        <div class="mobile-trio">
+          <div class="phone-frame">
+            <div class="phone-screen"><img src="saudade-mobile-1.png" alt="Saudade — Home"></div>
+            <div class="screen-label">Home — Daily Streak &amp; Active Mission</div>
+          </div>
+          <div class="phone-frame">
+            <div class="phone-screen"><img src="saudade-mobile-2.png" alt="Saudade — Missions"></div>
+            <div class="screen-label">Missions — Real Scenarios</div>
+          </div>
+          <div class="phone-frame">
+            <div class="phone-screen"><img src="saudade-mobile-3.png" alt="Saudade — Premium Missions"></div>
+            <div class="screen-label">Missions — Bureaucracy, Work, Family</div>
+          </div>
+          <div class="phone-frame">
+            <div class="phone-screen"><img src="saudade-mobile-4.png" alt="Saudade — Vocabulary"></div>
+            <div class="screen-label">Vocab — Survival Phrases</div>
+          </div>
+          <div class="phone-frame">
+            <div class="phone-screen"><img src="saudade-mobile-5.png" alt="Saudade — Decode"></div>
+            <div class="screen-label">Decode — Documents &amp; Menus</div>
+          </div>
+          <div class="phone-frame">
+            <div class="phone-screen"><img src="saudade-mobile-6.png" alt="Saudade — SOS"></div>
+            <div class="screen-label">SOS — Instant Help</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
 <div class="project-modal-overlay" id="plantappModal" onclick="if(event.target===this)closeModal('plantappModal')">
   <button class="modal-close" onclick="closeModal('plantappModal')">&times;</button>
   <div class="project-modal">
